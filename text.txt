@@ -1,0 +1,288 @@
+Build a high-end single-page dark developer portfolio using:
+
+**React + Vite + TypeScript + Tailwind CSS + GSAP + Framer Motion + hls.js**
+
+This is NOT a designer portfolio.
+The tone must reflect a **system builder / frontend developer / automation-focused profile**.
+
+---
+
+# 🎯 CORE IDENTITY
+
+Name: **Kevisen Permal**
+
+Primary message:
+"I build systems that solve real problems."
+
+Tone:
+
+* Minimal
+* Technical
+* Execution-focused
+* Clean and modern (not artistic or overly decorative)
+
+Avoid:
+
+* Generic designer wording
+* Dribbble-style creativity language
+
+---
+
+# 🎨 GLOBAL DESIGN SYSTEM
+
+## Fonts
+
+* Inter (300–700) → body
+* Instrument Serif (italic) → display accents only
+
+## Colors (HSL variables)
+
+--bg: 0 0% 4%;
+--surface: 0 0% 8%;
+--text: 0 0% 96%;
+--muted: 0 0% 53%;
+--stroke: 0 0% 12%;
+--accent: 210 40% 65%;
+
+## Tailwind mapping
+
+bg: hsl(var(--bg))
+surface: hsl(var(--surface))
+text-primary: hsl(var(--text))
+muted: hsl(var(--muted))
+stroke: hsl(var(--stroke))
+
+## Accent Gradient
+
+linear-gradient(90deg, #89AACC 0%, #4E85BF 100%)
+
+## Theme
+
+* Dark only
+* No toggle
+
+---
+
+# ⏳ SECTION 1: LOADING SCREEN
+
+* Fullscreen overlay
+* Counter 000 → 100 over ~2.7s
+* Rotating words:
+  ["Build", "Optimize", "Automate"]
+
+Layout:
+
+* Top-left: "Portfolio"
+* Center: animated word
+* Bottom-right: counter
+* Bottom: progress bar with gradient
+
+After complete → fade out
+
+---
+
+# 🚀 SECTION 2: HERO
+
+## Background
+
+* HLS video using hls.js
+* Dark overlay
+* Subtle bottom gradient fade
+
+## Navbar (floating pill)
+
+Items:
+
+* Logo (KP initials)
+* Links: Home / Work / Resume
+* CTA: "Contact"
+
+---
+
+## Hero Content (centered)
+
+Eyebrow:
+"PORTFOLIO 2026"
+
+### Name
+
+Kevisen Permal
+(big, serif italic)
+
+### Dynamic Role Line
+
+"A {role} building real systems."
+
+Roles rotate every 2s:
+
+* Frontend Developer
+* Automation Builder
+* System Thinker
+* Problem Solver
+
+### Description
+
+"I build and optimize real-world digital systems — from frontend interfaces to automation tools and scraping pipelines."
+
+### CTA Buttons
+
+* "View Projects"
+* "Contact"
+
+---
+
+## Animations
+
+Use GSAP:
+
+* fade + upward motion
+* slight blur reveal
+
+---
+
+# 🧠 SECTION 3: PROJECTS (IMPORTANT)
+
+Title:
+"Projects & Execution"
+
+NOT "design work"
+
+---
+
+## Projects Grid (bento style)
+
+Include 4 REAL projects:
+
+### 1. Bootcamp Platform
+
+Description:
+"Structured learning platform built to organize and deliver technical content efficiently."
+
+### 2. Jira Generator Tool
+
+Description:
+"Automated structured Jira ticket creation to reduce manual input and improve workflow consistency."
+
+### 3. Scraping Bots
+
+Description:
+"Built scalable scraping pipelines to extract and structure data across multiple sources."
+
+### 4. Chrome Extensions
+
+Description:
+"Custom browser tools designed to automate repetitive workflows and improve daily productivity."
+
+---
+
+Each card:
+
+* clean UI
+* hover overlay
+* "View Project"
+
+---
+
+# ⚙️ SECTION 4: EXPERIMENTS
+
+Rename from "explorations"
+
+Title:
+"Experiments & Systems"
+
+Content:
+
+* UI experiments
+* automation concepts
+* small tools
+
+Use parallax scroll with GSAP
+
+---
+
+# 📊 SECTION 5: STATS
+
+Replace fake stats with realistic ones:
+
+* "2+ Years in Production"
+* "Dozens of Projects Built"
+* "Multiple Systems Deployed"
+
+---
+
+# 📬 SECTION 6: CONTACT
+
+## Background
+
+* Same video (flipped vertically)
+* Dark overlay
+
+## Marquee text (GSAP infinite scroll):
+
+"EXECUTION OVER THEORY • SYSTEMS > IDEAS • BUILD > TALK •"
+
+---
+
+## CTA
+
+Button:
+"Contact"
+
+---
+
+## Footer
+
+* GitHub
+* LinkedIn
+* Optional Twitter
+
+Status:
+"Open to opportunities"
+
+---
+
+# 🧩 TECH REQUIREMENTS
+
+* Smooth scrolling navigation
+* Page transitions
+* Modular components
+* Clean file structure
+* Fully responsive
+* Use Framer Motion for UI animations
+* Use GSAP for scroll + hero animation
+* Use hls.js for video background
+
+---
+
+# 🚫 IMPORTANT RULES
+
+Do NOT:
+
+* Use fake names (like Michael Smith)
+* Use generic designer language
+* Add unnecessary visual noise
+* Overcomplicate UI
+
+DO:
+
+* Keep it sharp and intentional
+* Focus on clarity and execution
+* Make it feel like a real developer portfolio
+
+---
+
+# 🔥 FINAL GOAL
+
+The final result should feel like:
+
+"A frontend developer who builds real systems, automation tools, and scalable solutions — not just interfaces."
+
+---
+
+Generate:
+
+* Full project structure
+* Main Index.tsx
+* Components (Navbar, Hero, Projects, etc.)
+* Tailwind config
+* Animations setup
